@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:48:51.968Z",
+  "generatedAt": "2026-12-10T00:10:27.872Z",
   "listingCount": 5,
   "listings": [
     {
@@ -48,6 +48,10 @@
         },
         {
           "name": "Sold Price",
+          "value": ""
+        },
+        {
+          "name": "Net Profit",
           "value": ""
         }
       ],
@@ -115,6 +119,10 @@
         {
           "name": "Sold Price",
           "value": "$5,995,000"
+        },
+        {
+          "name": "Net Profit",
+          "value": ""
         }
       ],
       "dateUpdated": "2026-09-21T21:39:57Z"
@@ -246,6 +254,10 @@
         {
           "name": "Sold Price",
           "value": "$2,290,000"
+        },
+        {
+          "name": "Net Profit",
+          "value": ""
         }
       ],
       "dateUpdated": "2026-09-14T03:26:12Z"
@@ -367,9 +379,13 @@
         {
           "name": "Sold Price",
           "value": ""
+        },
+        {
+          "name": "Net Profit",
+          "value": "$1,047,651"
         }
       ],
-      "dateUpdated": "2026-12-09T23:47:16Z"
+      "dateUpdated": "2026-12-09T23:57:25Z"
     },
     {
       "id": 21204,
@@ -478,6 +494,10 @@
         {
           "name": "Sold Price",
           "value": "$1,480,000"
+        },
+        {
+          "name": "Net Profit",
+          "value": ""
         }
       ],
       "dateUpdated": "2026-09-14T03:26:31Z"
