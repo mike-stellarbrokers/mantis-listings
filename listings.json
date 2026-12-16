@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T11:48:27.316Z",
+  "generatedAt": "2026-12-16T05:17:32.530Z",
   "listingCount": 5,
   "listings": [
     {
-      "id": 29571,
-      "uniqueId": "bus29571",
+      "id": 28585,
+      "uniqueId": "bus28585",
       "listingType": "business",
-      "heading": "Off Market Sale in Melbourne's West",
-      "description": "Under OFFER.<br /><br />",
-      "displayPrice": "POA",
-      "sold": false,
+      "heading": "Turnkey Opportunity in Prime Location",
+      "description": "Established and thriving, this exceptional hotel presents a rare opportunity to acquire a well-regarded hospitality business in a prime location. Boasting a strong reputation built over many years of consistent operation, the property attracts a loyal mix of leisure and corporate guests throughout the year. With impressive occupancy rates and a solid foundation of repeat clientele, this turnkey business is ready for a new owner to step in and continue its proven success.<br /><br />The hotel features beautifully appointed guest rooms, elegant common areas, and versatile function spaces suitable for weddings, conferences, and private events. On-site amenities include a fully licensed restaurant and bar, ample guest parking, and modern facilities throughout. Recent investment in refurbishment and infrastructure ensures the property is presented to a high standard, minimising the need for immediate capital expenditure and allowing the incoming owner to focus on growth from day one.<br /><br />Financially, the business demonstrates healthy and sustainable revenue streams supported by accommodation, food and beverage sales, and event hosting. Detailed financial records are available to qualified buyers, revealing strong profit margins and clear opportunities for further expansion. Whether through enhanced marketing, extended dining offerings, or the development of additional revenue channels, there is significant scope to build upon the established performance and increase returns.<br /><br />This is an ideal acquisition for an experienced hotelier, an investor seeking a robust income-producing asset, or an owner-operator looking to embrace a rewarding lifestyle business. Supported by a skilled and dedicated team who are keen to remain in place, the transition of ownership can be seamless. Genuine enquiries are invited, and a comprehensive information pack including full financials and a detailed inventory is available upon request. Early interest is strongly encouraged for this outstanding opportunity.<br /><br />",
+      "displayPrice": "SOLD",
+      "sold": true,
       "archived": false,
       "underContract": true,
       "address": {
-        "street": "",
-        "suburb": "",
+        "street": "2A  Wests Rd ",
+        "suburb": "MARIBYRNONG",
         "state": "VIC",
         "postcode": "3032",
         "country": "Australia"
@@ -26,9 +26,9 @@
       ],
       "photos": [
         {
-          "full": "https://dcvut9d9kis5d.cloudfront.net/agent1478_business_extra_7167132.jpg",
-          "thumbnail": "https://dcvut9d9kis5d.cloudfront.net/agent1478_th_business_extra_7167132.jpg",
-          "mid": "https://dcvut9d9kis5d.cloudfront.net/agent1478_mid_business_extra_7167132.jpg"
+          "full": "https://dcvut9d9kis5d.cloudfront.net/agent1478_business_extra_7116778.jpeg",
+          "thumbnail": "https://dcvut9d9kis5d.cloudfront.net/agent1478_th_business_extra_7116778.jpeg",
+          "mid": "https://dcvut9d9kis5d.cloudfront.net/agent1478_mid_business_extra_7116778.jpeg"
         }
       ],
       "brochure": null,
@@ -55,7 +55,7 @@
           "value": ""
         }
       ],
-      "dateUpdated": "2026-12-09T22:33:49Z"
+      "dateUpdated": "2026-12-16T02:09:47Z"
     },
     {
       "id": 25672,
